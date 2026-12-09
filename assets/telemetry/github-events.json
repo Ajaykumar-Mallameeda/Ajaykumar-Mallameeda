@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "account": "Ajaykumar-Mallameeda",
+  "sources": {
+    "repositories": "https://api.github.com/users/Ajaykumar-Mallameeda/repos?type=owner&per_page=100",
+    "events": "https://api.github.com/users/Ajaykumar-Mallameeda/events/public?per_page=100"
+  },
+  "capturedAt": "2026-12-09T04:41:52Z",
+  "scope": "GitHub public repositories and the limited public user-events feed",
+  "repositoryPolicy": "Owned public repositories, including forks and archived repositories",
+  "pushMetric": "Latest public PushEvent by the account to a repository in that inventory, within the returned feed",
+  "eventPeriodUtc": {
+    "from": "2026-11-29",
+    "through": "2026-11-30"
+  },
+  "repositories": {
+    "public": 11,
+    "nonFork": 10,
+    "forks": 1
+  },
+  "latestPush": {
+    "repository": "Liner-Worldsmall",
+    "day": "2026-11-30"
+  },
+  "artworkBytes": 1734
+}
