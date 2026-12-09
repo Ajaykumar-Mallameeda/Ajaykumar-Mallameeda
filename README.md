@@ -1,135 +1,186 @@
-<!-- 00: System Initialization -->
+<div align="center">
+  <h1>Ajaykumar Mallameeda</h1>
+  <p>
+    <b>Computer Science & Engineering</b> · <b>Indian Institute of Technology Palakkad</b>
+  </p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=22C55E&center=true&vCenter=true&width=500&lines=AI+%26+Backend+Engineering;Building+practical+systems;Distributed+Systems+%26+Optimization;Continuous+learner" alt="Typing animation cycling through: AI and Backend Engineering, Building practical systems, Distributed Systems and Optimization, Continuous learner" />
+  </p>
+</div>
 
-![Ajaykumar · Artificial Intelligence, Systems Engineering and Optimization](assets/profile/hero-banner.svg)
+---
 
-# Ajaykumar Mallameeda
+## > whoami
 
-**Artificial Intelligence · Systems Engineering · Optimization**
+I'm a Computer Science and Engineering student at IIT Palakkad, building strong foundations in AI and Backend Engineering through practical, well-engineered projects. My work spans optimization algorithms, distributed systems, computer vision pipelines, and full-stack AI applications.
 
-GitHub display name **Ajaykumar** · **@Ajaykumar-Mallameeda**
+I care about clean architecture, measurable results, and engineering decisions I can explain.
 
-## 01 — Engineer Profile
+---
 
-<p align="center"><img src="assets/profile/ascii-portrait.gif" width="360" alt="Animated ASCII portrait of Ajaykumar Mallameeda"></p>
+## > about
 
-[View the static ASCII portrait](assets/profile/ascii-portrait.png)
+```yaml
+name: Ajaykumar Mallameeda
+role: CSE Student
+institution: Indian Institute of Technology Palakkad
+interests:
+  - Artificial Intelligence
+  - Backend Engineering
+  - Distributed Systems
+  - Agentic AI
+currently_building:
+  - Liner Shipping Optimizer (GA + MILP, FastAPI, K8s)
+  - AI Communication Assistant (Next.js, TypeScript, LLMs)
+learning:
+  - Agentic AI architectures
+  - Distributed systems design
+  - Advanced backend patterns
+open_to: Software Engineering / AI Engineering roles
+```
 
-![IIT Palakkad · Computer Science & Engineering](assets/profile/identity-card.svg)
+---
 
-I’m a Computer Science & Engineering student at IIT Palakkad. I build intelligent computational systems that combine learning, optimization and software engineering. I care about clean architecture and being able to explain the decisions behind it.
+## > focus
 
-![](assets/profile/section-divider.svg)
+- **Agentic AI** — Multi-agent orchestration, LLM workflows, autonomous decision systems
+- **Backend Engineering** — Scalable APIs, distributed systems, cloud-native architecture
+- **Optimization & OR** — Metaheuristics, MILP, combinatorial optimization, vehicle routing
+- **Computer Vision** — Deep learning for medical imaging, CNNs, object detection
+- **Cloud Infrastructure** — Containerization (Docker, K8s), CI/CD, cloud deployment
+- **LLM Applications** — RAG systems, prompt engineering, AI-powered tools
 
-## 02 — Flagship System
+---
 
-### Distributed Maritime Route Optimization Platform
+## > tools
 
-**Functional prototype · Team project · Public WorldSmall scope**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,csharp,java,html,css" alt="Programming languages: Python, TypeScript, JavaScript, C++, C#, Java, HTML, CSS" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,fastapi,flask" alt="Frameworks: React, Next.js, Tailwind CSS, Node.js, FastAPI, Flask" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="Machine learning: PyTorch, TensorFlow, OpenCV" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" alt="Databases: PostgreSQL, MongoDB, Redis" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,linux,bash,postman,unity,vscode" alt="Tools: Docker, Kubernetes, Git, Linux, Bash, Postman, Unity, VS Code" />
+</p>
 
-![WorldSmall maritime network design with a conceptual route trace](assets/projects/maritime/worldsmall.svg)
+---
 
-Liner shipping network design involves choosing which services to operate, how often to sail them and how to route cargo through the resulting network. In **Liner-Worldsmall**, an orchestrator partitions the problem across regional agents. A hierarchical genetic algorithm searches service and frequency choices. Network reconciliation applies a PuLP/CBC mixed-integer model, and the coordinator reviews the regional results alongside the reconciled network ledger.
+## > projects
 
-![The orchestrator dispatches regional agents, reconciles the network and sends updates through FastAPI WebSockets to React](assets/projects/maritime/architecture.svg)
+### Liner Shipping Optimizer
+*Distributed GA + MILP system for maritime liner network optimization*
 
-*Original WorldSmall architecture illustration.* FastAPI streams orchestrator events over WebSockets to the React/Vite visualization. The public exhibit covers the WorldSmall implementation and its recorded artifacts.
+**Problem:** Global liner shipping networks involve complex routing decisions across multiple ports, vessel types, and cargo demands. Traditional optimization methods don't scale to real-world problem sizes.
 
-**Stack** — Python, hierarchical GA, MILP, PuLP/CBC, FastAPI, WebSocket, React and Vite.
+**Approach:** Hybrid architecture combining a genetic algorithm for global search with mixed-integer linear programming for local refinement, orchestrated across multiple agent-based regional solvers.
 
-[Explore Liner-Worldsmall](https://github.com/Ajaykumar-Mallameeda/Liner-Worldsmall)
+**Engineering challenges:**
+- Decomposing a combinatorial problem across distributed agents
+- Coordinating parallel GA runs with MILP-based constraint resolution
+- Building a reactive dashboard for real-time optimization monitoring
 
-## 03 — Engineered Systems
+```
+Tech: Python · FastAPI · Kubernetes · Docker · React · PostgreSQL
+```
 
-### HaloIsland
+<a href="https://github.com/Ajaykumar-Mallameeda/Liner_shipping_optimizer"><code>View Repository &rarr;</code></a>
 
-**Functional prototype · Source-only Windows overlay**
+> **Note:** Exploration of distributed optimization architectures. Simulation results reflect controlled experimental environments.
 
-![Selected HaloIsland presentation paths across an idle line, compact pill and expanded panel](assets/projects/haloisland/states.svg)
-
-HaloIsland explores how a native Windows overlay can present activity without taking over the desktop. C# state logic governs the idle line, compact pill and expanded panel, with hover dwell, leave grace and explicit pinning. The repository separates those interaction rules from Win32 hosting and Windows composition rendering and includes a harness and measurement infrastructure. The published prototype documentation scopes testing to the primary monitor.
-
-[Explore HaloIsland](https://github.com/Ajaykumar-Mallameeda/HaloIsland)
+---
 
 ### Intelligent Traffic Flow Management System
+*Adaptive signal control and vehicle routing via time-varying network flow optimization*
 
-**Team functional prototype with integration requirements**
+**Problem:** Urban traffic congestion at intersections is managed by static timing schedules that don't adapt to real-time conditions.
 
-![Example Python allocator writes three green durations to a shared timing file polled by Unity](assets/projects/traffic/timing-flow.svg)
+**Approach:** A Unity-based traffic simulation with an external optimizer for dynamic signal timing. File-based IPC connects a Python optimization engine to a 3D Unity simulation environment.
 
-This Unity/C# simulation studies adaptive signal timing at one intersection. An example Python allocator converts lane counts into green durations. The Unity reader polls a timing file, so the writer and reader need a shared path and a configured scene. I contributed to the simulation architecture and Unity implementation, as documented by the team.
+**My role:** Simulation architecture and Unity implementation. Team project with 4 contributors across simulation, signal control, path routing, and vehicle pooling modules.
 
-[Explore the traffic simulation and team roles](https://github.com/Ajaykumar-Mallameeda/Intelligent-Traffic-Flow-Management-System)
+**Engineering highlights:**
+- Multi-language, multi-process architecture (Unity + Python orchestrator)
+- External optimizer generates adaptive signal timings based on traffic density
 
-![](assets/profile/section-divider.svg)
+```
+Tech: C# · Unity · Python · OpenCV · TensorFlow · YOLO
+```
 
-## 04 — Research & Development
+<a href="https://github.com/Ajaykumar-Mallameeda/Intelligent-Traffic-Flow-Management-System"><code>View Repository &rarr;</code></a>
 
-### RL Liner Shipping Engine
+> **&#9888; Known limitation:** Single-intersection simulation. File-polling IPC (not event-driven). Trade-offs documented in the repository.
 
-**Research experiment · Team project**
-
-![Graph-encoded network state informs an LSTM service policy, with flow evaluation feeding the next environment observation](assets/projects/rl-shipping/policy-loop.svg)
-
-This experiment casts shipping-network design as sequential service construction in a Python Gymnasium environment. A PyTorch encoder uses graph attention and an LSTM decoder generates service actions. The environment adds a proposed service, evaluates the resulting network through multi-commodity flow and returns a reward and updated state. Training uses clipped PPO and includes a CUDA-aware PyTorch path.
-
-[Explore RL Liner Shipping](https://github.com/Ajaykumar-Mallameeda/RL_LINER_SHIPPING)
+---
 
 ### Diabetic Retinopathy Detection
+*Deep learning grading pipeline for retinal fundus images*
 
-**Research experiment · Academic image grading**
+**Problem:** Manual grading of retinal fundus images for diabetic retinopathy is time-consuming and subjective. Automated screening can assist clinicians.
 
-![Fundus image preprocessing leads to classical features with SVM or KNN and a separate PyTorch classifier path](assets/projects/retinopathy/model-paths.svg)
+**Approach:** Two parallel pipelines — a classical image processing approach (SVM, KNN with hand-crafted features) and a deep learning pipeline using MobileNetV2 with transfer learning.
 
-This study compares approaches to grading diabetic retinopathy severity from fundus images. It includes OpenCV preprocessing, scikit-learn SVM/KNN, and a PyTorch registry with a custom CNN, MobileNetV2 and EfficientNet-B0. FastAPI exposes a prediction path and a Streamlit/Plotly dashboard presents research outputs. The scope is academic evaluation.
+**Key work:**
+- Feature extraction pipeline: adaptive histogram equalization, discrete wavelet transform, Gabor filters, K-means segmentation
+- Transfer learning with MobileNetV2 for severity grading
+- SVM: ~96% accuracy on DIARETDB1 (89-image dataset — preliminary results)
 
-[Explore the retinal grading research](https://github.com/Ajaykumar-Mallameeda/Diabetic-Retinopathy-Detection)
+```
+Tech: Python · PyTorch · TensorFlow · OpenCV · Scikit-learn
+```
 
-## 05 — Engineering Domains
+<a href="https://github.com/Ajaykumar-Mallameeda/Diabetic-Retinopathy-Detection"><code>View Repository &rarr;</code></a>
 
-![Engineering domains spanning AI, optimization, systems, full-stack, vision and scientific computing](assets/profile/engineering-domains.svg)
+> **Results context:** Single-dataset experiments. Not validated for clinical use. Educational and research purposes only.
 
-- **Artificial intelligence** — Graph-based policy learning and deep classification.
-- **Mathematical optimization** — Genetic search, service frequency selection and mixed-integer network models.
-- **Systems engineering** — Agent coordination, native Windows interactions and file-based interprocess communication.
-- **Backend and full-stack engineering** — APIs, event delivery and web visualization.
-- **Computer vision** — Retinal preprocessing and model evaluation.
-- **Scientific computing and graphics** — Flow evaluation, framework-level GPU training experiments and team graphics coursework.
+---
 
-## 06 — Technology Matrix
+## > stats
 
-![Technology groups for AI, vision, optimization, APIs, systems and graphics](assets/profile/technology-matrix.svg)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ajaykumar-Mallameeda&show_icons=true&theme=dark&bg_color=0D1117&text_color=E2E8F0&icon_color=22C55E&title_color=22C55E&border_color=1E293B&hide_border=true&count_private=true" alt="GitHub statistics showing total stars, commits, pull requests, and issues across all repositories" />
+</div>
 
-- **Programming and optimization** — Python, hierarchical GA, PuLP and CBC. [Liner-Worldsmall](https://github.com/Ajaykumar-Mallameeda/Liner-Worldsmall)
-- **Learning and vision** — Gymnasium, PyTorch, CUDA-aware framework training, OpenCV and scikit-learn. [Shipping policy](https://github.com/Ajaykumar-Mallameeda/RL_LINER_SHIPPING) · [Retinal grading](https://github.com/Ajaykumar-Mallameeda/Diabetic-Retinopathy-Detection)
-- **APIs and visualization** — FastAPI, WebSocket, React, Vite, Streamlit and Plotly. [Maritime visualization](https://github.com/Ajaykumar-Mallameeda/Liner-Worldsmall) · [Research dashboard](https://github.com/Ajaykumar-Mallameeda/Diabetic-Retinopathy-Detection)
-- **Systems and simulation** — C#, Win32, Windows.UI.Composition and Unity. [HaloIsland](https://github.com/Ajaykumar-Mallameeda/HaloIsland) · [Traffic simulation](https://github.com/Ajaykumar-Mallameeda/Intelligent-Traffic-Flow-Management-System)
-- **Graphics coursework** — C++17, OpenGL, GLFW, GLEW and CMake in a team assignment. [Computer Graphics coursework](https://github.com/Ajaykumar-Mallameeda/Computer-graphics)
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ajaykumar-Mallameeda&theme=dark&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&sideNums=E2E8F0&sideLabels=64748B&dates=64748B&border=1E293B&stroke=1E293B&hide_border=true" alt="Contribution streak graph showing longest streak, current streak, and total contributions over time" />
+</div>
 
-## 07 — Achievements
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaykumar-Mallameeda&layout=compact&theme=dark&bg_color=0D1117&text_color=E2E8F0&title_color=22C55E&border_color=1E293B&hide_border=true" alt="Most used programming languages by repository byte count: Python, TypeScript, JavaScript, C#, C++, and others" />
+</div>
 
-**Academic and project milestones**
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumar-Mallameeda&bg_color=0D1117&color=22C55E&line=22C55E&point=22C55E&area=true&area_color=22C55E&hide_border=true&radius=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumar-Mallameeda&bg_color=ffffff&color=22C55E&line=22C55E&point=1E3A5F&area=true&area_color=22C55E22&hide_border=false&radius=8" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumar-Mallameeda&bg_color=0D1117&color=22C55E&line=22C55E&point=22C55E&area=true&area_color=22C55E&hide_border=true&radius=8" alt="Contribution activity graph showing commit timeline across all repositories" />
+  </picture>
+</div>
 
-- Published WorldSmall implementation and experiment artifacts as part of the maritime team project. [WorldSmall source](https://github.com/Ajaykumar-Mallameeda/Liner-Worldsmall)
-- Contributed to the simulation architecture and Unity implementation of the team’s adaptive traffic testbed. [Traffic simulation and team roles](https://github.com/Ajaykumar-Mallameeda/Intelligent-Traffic-Flow-Management-System)
+---
 
-## 08 — System Telemetry
+## > connect
 
-![Dated snapshot of public repository counts and the latest matching public push. Exact values are available in the snapshot data.](assets/telemetry/public-events.svg)
+<p align="center">
+  <a href="https://github.com/Ajaykumar-Mallameeda">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat&logo=github&logoColor=22C55E" alt="GitHub profile" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ajaykumar-mallameeda-5942b3315">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat&logo=linkedin&logoColor=22C55E" alt="LinkedIn profile" />
+  </a>
+  &nbsp;
+  <a href="mailto:11231021@smail.iitpkd.ac.in">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=flat&logo=gmail&logoColor=22C55E" alt="Email: 11231021@smail.iitpkd.ac.in" />
+  </a>
+</p>
 
-The UTC-dated snapshot counts public repositories I own, including forks and archived repositories, and shows a separate non-fork count. The latest push is drawn from GitHub’s limited public event feed for those repositories.
+---
 
-[Snapshot data and capture time](assets/telemetry/github-events.json) · [Public event source](https://api.github.com/users/Ajaykumar-Mallameeda/events/public?per_page=100) · [GitHub contribution calendar](https://github.com/Ajaykumar-Mallameeda?tab=overview) · [Public repositories](https://github.com/Ajaykumar-Mallameeda?tab=repositories)
-
-## 09 — Engineering Terminal
-
-![Engineering interests in optimization, learning and architecture](assets/profile/engineering-terminal.svg)
-
-**Engineering focus** — Build tractable models for constrained decisions and make system behavior visible through clear interfaces.
-
-**Research interests** — Learning-based policies for network design, distributed coordination and backend architecture.
-
-## 10 — Communication Channels
-
-[Ajaykumar-Mallameeda on GitHub](https://github.com/Ajaykumar-Mallameeda)
-
-![](assets/profile/footer-banner.svg)
+<p align="center">
+  <em>Building strong foundations in AI and Backend Engineering through practical, well-engineered projects.</em>
+  <br>
+  <sub>IIT Palakkad · CSE 2023–2027</sub>
+</p>
